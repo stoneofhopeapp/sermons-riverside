@@ -1,0 +1,29 @@
+[
+  {
+    "id": "6b053fc661f413f7b12f1b27",
+    "churchKey": "riverside",
+    "title": "Romans – 2026",
+    "bookOrd": 45,
+    "startedOn": "20260913",
+    "lastPreachedOn": "20260913",
+    "isFinished": false
+  },
+  {
+    "id": "6a166ac5f315e27a81e5b121",
+    "churchKey": "riverside",
+    "title": "1 Timothy – 2026",
+    "bookOrd": 54,
+    "startedOn": "20260412",
+    "lastPreachedOn": "20260607",
+    "isFinished": true
+  },
+  {
+    "id": "684dc1afd7ca784926027ca8",
+    "churchKey": "riverside",
+    "title": "Exodus – 2025",
+    "bookOrd": 2,
+    "startedOn": "20251015",
+    "lastPreachedOn": "20260520",
+    "isFinished": true
+  }
+]
