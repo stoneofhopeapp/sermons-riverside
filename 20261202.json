@@ -1,0 +1,23 @@
+[
+  {
+    "id": "6b142095784ed053db7bfe1c",
+    "churchKey": "riverside",
+    "preachedOn": "20261202",
+    "seriesId": "6a78f7c09523fa297872371f",
+    "title": "Gods Way Is Perfect",
+    "preacher": "Brent Smith",
+    "date": "Dec 02/26",
+    "intro": "In 2 Samuel 22:21–33, King David shifts from describing God’s dramatic rescue to explaining why God’s justice and character are reliable—showing how integrity, humility, and trusting God lead to strength and protection.",
+    "audioUrl": "https://riversidecalvary.com/wp-content/uploads/messages/1-2samuel/261202_2Samuel_22_21-33.mp3",
+    "videoUrl": "https://youtu.be/zUbsONLZMUA",
+    "youtubeId": "zUbsONLZMUA",
+    "thumbnailUrl": "https://riversidecalvary.com/wp-content/uploads/2026/12/251015_1Samuel_14.24-15w-720x480.jpg",
+    "pdfUrl": "",
+    "book": "2 Samuel",
+    "bookOrd": 10,
+    "chapterRange": "2 Samuel 22:21-33",
+    "chapters": [
+      22
+    ]
+  }
+]
