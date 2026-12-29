@@ -1,5 +1,5 @@
 {
-  "latestVersion": "20261220",
+  "latestVersion": "20261227",
   "files": [
     "20260518.json",
     "20260524.json",
@@ -12,10 +12,12 @@
     "20261213.json",
     "20261216.json",
     "20261220.json",
+    "20261227.json",
     "series_20260528.json",
     "series_20260802.json",
     "series_20261122.json",
     "series_20261213.json",
-    "series_20261220.json"
+    "series_20261220.json",
+    "series_20261227.json"
   ]
 }
